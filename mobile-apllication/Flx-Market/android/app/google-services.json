@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "260559848797",
+    "project_id": "flxmarket-6664b",
+    "storage_bucket": "flxmarket-6664b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260559848797:android:760de78e9d9c28bbe4d4b4",
+        "android_client_info": {
+          "package_name": "com.example.flx_market"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "260559848797-a8j57s8l5urv27ri9uubfjjp5ji1d6bi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI3jygwiR_eo7Q3TJejvM3ByJAL1xirBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "260559848797-a8j57s8l5urv27ri9uubfjjp5ji1d6bi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "260559848797-uh8btimkrt34v6m1ha2iuk62a8l244tp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flxMarket"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
